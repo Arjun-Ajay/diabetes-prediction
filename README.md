@@ -1,0 +1,1 @@
+Demo of diabetes prediction app made as part of S6 Biomedical Informatics course.
